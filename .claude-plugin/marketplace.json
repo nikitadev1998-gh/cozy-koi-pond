@@ -1,0 +1,14 @@
+{
+  "name": "koi-pond",
+  "description": "Cozy, eye-friendly animated backgrounds for Claude Code desktop. Six calm scenes in one mod, with live context, token and usage stats.",
+  "owner": {
+    "name": "nikitadev1998-gh"
+  },
+  "plugins": [
+    {
+      "name": "koi-pond",
+      "source": "./",
+      "description": "Cozy, eye-friendly animated backgrounds for Claude Code desktop. Six calm scenes in one mod, with live context, token and usage stats."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "koi-pond",
+  "version": "1.0.0",
+  "description": "Cozy, eye-friendly animated backgrounds for Claude Code desktop. Six calm scenes in one mod, with live context, token and usage stats.",
+  "author": {
+    "name": "nikitadev1998-gh"
+  },
+  "homepage": "https://github.com/nikitadev1998-gh/koi-pond",
+  "repository": "https://github.com/nikitadev1998-gh/koi-pond",
+  "license": "MIT",
+  "keywords": [
+    "claude-code-mod",
+    "theme",
+    "animated-background",
+    "backdrop",
+    "cozy",
+    "koi-pond",
+    "usage-tracker"
+  ],
+  "types": "./types/index.d.ts"
+}

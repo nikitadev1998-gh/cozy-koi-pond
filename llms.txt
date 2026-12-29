@@ -1,0 +1,32 @@
+# Koi Pond
+
+> Cozy, eye-friendly animated backgrounds for Claude Code desktop. Six calm scenes in one mod, with live context, token and usage stats.
+
+Koi Pond is a Claude Code mod (a plugin with a hooks module). It draws an animated SVG behind the chat in the Code tab of the Claude desktop app. The six scenes are Koi Pond, Night, Spring, Autumn, Rain and Winter.
+
+Install from a shell: `claude plugin install koi-pond --marketplace nikitadev1998-gh/koi-pond`
+Install in a Claude Code terminal session: `/plugin install koi-pond --marketplace nikitadev1998-gh/koi-pond`
+
+Commands: `/scene` for the next scene, `/scene [koi-pond|night|spring|autumn|rain|winter]` to pick one, `/pond` for the same figures in a side panel.
+
+It makes no network requests, runs no programs and reads none of the user's files. It saves only the name of the last scene picked.
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/README.md): what each part of the pond means, installing, commands, privacy
+
+## Source
+
+- [plugin.json](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/.claude-plugin/plugin.json): the manifest
+- [register.tsx](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/register.tsx): every hook. Theme and backdrop with `$.theme.set`, drawing with `ui.render` on `Backdrop` and `Pane`, clicks with `ui.pointer`, usage with `$.session.usage`, saved choice with `$.store`
+- [koi.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/koi.ts): the shared layout and the default pond
+- [ponds.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/ponds.ts): Night, Spring, Autumn and Rain
+- [winter.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/winter.ts): Winter
+- [switcher.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/switcher.ts): the tray that switches scenes
+- [pond-themes.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/hooks/pond-themes.ts): app colors for the scenes
+- [index.d.ts](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/types/index.d.ts): the state contract
+- [koi-pond.test.tsx](https://raw.githubusercontent.com/nikitadev1998-gh/koi-pond/main/tests/koi-pond.test.tsx): tests
+
+## License
+
+MIT, except `hooks/make-colors.js` and `hooks/make-colors.d.ts`, which come from Claude Code's mod authoring kit.
